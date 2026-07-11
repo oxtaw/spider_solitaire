@@ -16,10 +16,9 @@ class HomeScreen extends ConsumerWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Icon(
-              Icons.spider,
-              size: 120,
-              color: Colors.white.withOpacity(0.8),
+            Text(
+              '🕷',
+              style: TextStyle(fontSize: 100),
             ),
             const SizedBox(height: 16),
             const Text(

@@ -41,10 +41,9 @@ class CardWidget extends StatelessWidget {
       child: CustomPaint(
         painter: _CardBackPainter(),
         child: Center(
-          child: Icon(
-            Icons.spider,
-            size: width * 0.4,
-            color: Colors.white30,
+          child: Text(
+            '🕷',
+            style: TextStyle(fontSize: width * 0.35),
           ),
         ),
       ),

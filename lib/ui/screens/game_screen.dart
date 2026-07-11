@@ -152,7 +152,7 @@ class _GameScreenState extends ConsumerState<GameScreen> {
         children: [
           _buildCompletedSuits(state, cardWidth),
           if (state.isStockEmpty)
-            const SizedBox(width: cardWidth * 2)
+            SizedBox(width: cardWidth * 2)
           else
             GestureDetector(
               onTap: () {
@@ -240,10 +240,9 @@ class _GameScreenState extends ConsumerState<GameScreen> {
                   border: Border.all(color: Colors.white38, width: 1.5),
                 ),
                 child: Center(
-                  child: Icon(
-                    Icons.spider,
-                    size: cardWidth * 0.35,
-                    color: Colors.white30,
+                  child: Text(
+                    '🕷',
+                    style: TextStyle(fontSize: cardWidth * 0.3),
                   ),
                 ),
               ),
